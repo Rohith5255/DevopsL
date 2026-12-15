@@ -1,0 +1,29 @@
+---
+- name: Configure Nginx using ansible template module
+  hosts: all
+  become: true
+  vars_files:
+    - vars.yml
+  tasks:
+    - name: install nginx
+      apt:
+        name: nginx
+        state: present
+
+    - name: enable and start nginx
+      service:
+        name: nginx
+        state: started
+        enabled: yes
+
+    - name: copy the template
+      template:
+        src: /home/rohith/index2.html.j2
+        dest: /var/www/html/index2.html.j2
+      notify: Restart nginx
+
+  handlers:
+    - name: Restart nginx
+      service:
+        name: nginx
+        state: restarted

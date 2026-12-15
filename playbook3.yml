@@ -1,0 +1,9 @@
+ - name: disable  nginx
+   hosts: all
+   become: true
+   tasks:
+    - name: Disable nginx pachages
+      service:
+        name: nginx
+        state: stopped
+        enabled: no

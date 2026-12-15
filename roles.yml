@@ -1,0 +1,6 @@
+---
+  - name: host a webpage
+    hosts: all
+    become: true
+    roles:
+      - appache

@@ -1,0 +1,17 @@
+- name: create users in loop
+  hosts: all
+  become: true
+  tasks:
+    - name: Add user
+      user:
+        name: "{{item}}"
+        state: absent
+
+      loop:
+       - user1
+       - user2
+       - user3
+       - user4
+       - user5
+       - nomad
+       - Mohith

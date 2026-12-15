@@ -1,0 +1,13 @@
+ - name: Create a new user and group
+   hosts: all
+   become: true
+   tasks:
+    - name: Add a new user
+      user:
+        name: Mohith
+        state: present
+      
+    - name: Add a new group
+      group:
+        name: Novavai
+        state: present

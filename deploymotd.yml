@@ -1,0 +1,5 @@
+ - name: deploy custom MOTD banner
+   hosts: all
+   become: true
+   vars:
+     env_name: "Production"

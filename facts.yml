@@ -1,0 +1,7 @@
+ - name: Show facts
+   hosts: all
+   become: true
+   tasks:
+    - name: show facts
+      debug:
+        msg: "{{ ansible_facts['hostname'] }} runs on {{ansible_facts['distribution'] }} {{ ansible_facts['memtotal_mb'] }} MB of RAM and every IP addresses of the server are: {{ ansible_facts['default_ipv4_addresses'] }}"

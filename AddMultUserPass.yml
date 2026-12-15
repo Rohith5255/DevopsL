@@ -1,0 +1,13 @@
+ - name: Create multiple user with passwords
+   hosts: all
+   become: true
+   vars_files:
+    - multpass.yml
+   tasks:
+    - name: Add users
+      user:
+        name: "{{ item.name }}"
+        password: "{{ item.passwords | password_hash ('sha512') }}"
+        state: present
+      
+      loop: "{{ users }}"

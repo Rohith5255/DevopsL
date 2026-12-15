@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Nginx Practice Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172b4d;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background: #0d9488;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #172b4d, #0d9488);
+            color: white;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #0d9488;
+            margin-bottom: 15px;
+        }
+
+        code {
+            display: block;
+            background: #172b4d;
+            color: #7ee787;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+
+        .status {
+            color: #16a34a;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        footer {
+            background: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 26px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Linux Web Server</h1>
+        <p>Nginx Hosting Practice Project</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#nginx">Nginx</a>
+        <a href="#commands">Commands</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to My Website!</h2>
+        <p>Successfully hosted using Nginx on a Linux server.</p>
+        <p>Learning Linux | Nginx | Web Hosting | DevOps</p>
+    </section>
+
+    <div class="container">
+
+        <section class="card" id="about">
+            <h2>About This Project</h2>
+            <p>
+                This is my first practice website hosted using
+                the Nginx web server on a Linux machine.
+            </p>
+            <p>
+                My goal is to understand web hosting, server
+                configuration, Linux administration, and deployment.
+            </p>
+        </section>
+
+        <section class="card" id="nginx">
+            <h2>What is Nginx?</h2>
+            <p>
+                Nginx is a powerful web server used to serve
+                websites and web applications. It can also work
+                as a reverse proxy, load balancer, and HTTP cache.
+            </p>
+        </section>
+
+        <section class="card" id="commands">
+            <h2>Useful Linux & Nginx Commands</h2>
+
+            <p>Check Nginx status:</p>
+            <code>sudo systemctl status nginx</code>
+
+            <p>Start Nginx:</p>
+            <code>sudo systemctl start nginx</code>
+
+            <p>Restart Nginx:</p>
+            <code>sudo systemctl restart nginx</code>
+
+            <p>Test Nginx configuration:</p>
+            <code>sudo nginx -t</code>
+
+            <p>Reload Nginx:</p>
+            <code>sudo systemctl reload nginx</code>
+        </section>
+
+        <section class="card">
+            <h2>Server Status</h2>
+            <p class="status">● Website Successfully Loaded!</p>
+            <p>Web Server: Nginx</p>
+            <p>Operating System: Linux</p>
+            <p>Project: Nginx Hosting Practice</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Linux Web Server | Built for Learning</p>
+        <p>Hosted with Nginx on Linux</p>
+    </footer>
+
+</body>
+</html>

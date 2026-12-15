@@ -1,0 +1,9 @@
+---
+templates:
+  - website_name: clone1
+    server_name: novavi
+    server_ip: "10.0.2.4"
+
+  - website_name: clone2
+    server_name: novavi
+    server_ip: "10.0.2.3"
